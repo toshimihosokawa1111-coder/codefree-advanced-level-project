@@ -1,31 +1,740 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-  <meta name="format-detection" content="telephone=no" />
-  <!-- meta情報 -->
-  <title>タイトル</title>
-  <meta name="description" content="" />
-  <meta name="keywords" content="" />
-  <!-- ogp -->
-  <meta property="og:title" content="" />
-  <meta property="og:type" content="" />
-  <meta property="og:url" content="" />
-  <meta property="og:image" content="" />
-  <meta property="og:site_name" content="" />
-  <meta property="og:description" content="" />
-  <!-- ファビコン -->
-  <link rel="icon" href="" />
-  <!-- css -->
-  <link rel="stylesheet" href="./css/styles.css">
-  <!-- JavaScript -->
-  <script src="https://code.jquery.com/jquery-3.6.0.js"></script>
-  <script defer src="./js/script.js"></script>
-</head>
-<body>
-  <div class="l-inner">
-    <p class="p-test">cocomateだよ\(^o^)/</p>
-  </div>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>
+      きたむらミュージックスクール |
+      「音楽で生きる」を叶えるミュージックスクール
+    </title>
+    <meta
+      name="description"
+      content="「音楽で生きる」を叶えるきたむらミュージックスクール。プロによるマンツーマン授業と収益化までのビジネスサポートで、音楽で稼ぎつづけるための力を身につけられます。"
+    />
+    <meta
+      name="keywords"
+      content="ミュージックスクール,音楽教室,マンツーマン,収益化,きたむらミュージックスクール"
+    />
+    <meta
+      property="og:title"
+      content="きたむらミュージックスクール | 「音楽で生きる」を叶えるミュージックスクール"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.com/" />
+    <meta property="og:image" content="https://example.com/images/ogp.jpg" />
+    <meta property="og:site_name" content="きたむらミュージックスクール" />
+    <meta
+      property="og:description"
+      content="「音楽で生きる」を叶えるきたむらミュージックスクール。プロによるマンツーマン授業と収益化までのビジネスサポートで、音楽で稼ぎつづけるための力を身につけられます。"
+    />
+    <!-- favicon -->
+    <link rel="icon" href="./images/logo.svg" />
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <!-- css -->
+    <link rel="stylesheet" href="./css/styles.css" />
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <!-- jQuery -->
+    <script
+      defer
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <!-- JavaScript -->
+    <script defer src="./js/script.js"></script>
+  </head>
+  <body>
+    <!-- header -->
+    <header class="p-header l-header">
+      <div class="p-header__inner l-inner">
+        <h1 class="p-header__logo">
+          <a href="./index.html">
+            <span class="p-header__image">
+              <img src="./images/logo.svg" alt="きたむらミュージックスクール" />
+            </span>
+            <span class="p-header__title"
+              >きたむら<span>ミュージックスクール</span>
+            </span>
+          </a>
+        </h1>
+
+        <!-- hamburger -->
+        <button
+          type="button"
+          class="p-header__hamburger js-hamburger"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+          aria-controls="drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="p-header__nav">
+          <nav class="p-header-nav">
+            <ul class="p-header-nav__items">
+              <li class="p-header-nav__item">
+                <a href="./plan.html" class="p-header-nav__link">料金</a>
+              </li>
+              <li class="p-header-nav__item">
+                <a href="./blog-list.html" class="p-header-nav__link">ブログ</a>
+              </li>
+              <li class="p-header-nav__item">
+                <a href="./result-list.html" class="p-header-nav__link">卒業実績</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="p-header-nav__btn">
+            <a href="./contact-form.html" class="c-btn">お問い合わせ</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- drawer -->
+      <div class="c-drawer js-drawer" id="drawer" aria-hidden="true">
+        <nav class="c-drawer__nav" aria-label="メインメニュー">
+          <ul class="c-drawer__items">
+            <li class="c-drawer__item">
+              <a href="./plan.html" class="c-drawer__link js-drawer-link"
+                >料金</a
+              >
+            </li>
+            <li class="c-drawer__item">
+              <a href="./blog-list.html" class="c-drawer__link js-drawer-link"
+                >ブログ</a
+              >
+            </li>
+            <li class="c-drawer__item">
+              <a href="./result-list.html" class="c-drawer__link js-drawer-link"
+                >卒業実績</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="l-main">
+      <!-- fv -->
+      <section class="p-fv">
+        <div class="p-fv__wrap">
+          <div class="p-fv__image">
+            <picture>
+              <source media="(min-width: 768px)" srcset="./images/fv.jpg" />
+              <img
+                src="./images/fv_sp.jpg"
+                alt="「音楽で生きる」を叶えるミュージックスクール"
+              />
+            </picture>
+          </div>
+          <div class="p-fv__mask"></div>
+          <div class="p-fv__catch">
+            <h2 class="p-fv__title">
+              「音楽で生きる」<br
+                class="u-mobile"
+              />を叶える<br />ミュージックスクール
+            </h2>
+          </div>
+        </div>
+      </section>
+      <!-- concept -->
+      <section class="p-concept">
+        <div class="p-concept__inner l-inner">
+          <h2 class="p-concept__title">
+            全人類、<br class="u-mobile" />ミュージシャン計画。
+          </h2>
+          <p class="p-concept__lead">
+            私たちは音楽を愛するすべての人が、音楽に熱狂できる世界を目指しています。
+          </p>
+          <div class="p-concept__arc">
+            <picture>
+              <source media="(min-width: 768px)" srcset="./images/arc.svg" />
+              <img src="./images/arc_sp.svg" alt="カーブ画像" />
+            </picture>
+          </div>
+          <div class="p-concept__list-wrap">
+            <ul class="p-concept__list">
+              <li class="p-concept__item">
+                <span class="p-concept__item-en">enthusiasm</span>
+                <span class="p-concept__item-dot"></span>
+                <span class="p-concept__item-ja">熱狂し</span>
+              </li>
+              <li class="p-concept__item">
+                <span class="p-concept__item-en">envision</span>
+                <span class="p-concept__item-dot"></span>
+                <span class="p-concept__item-ja">想像し</span>
+              </li>
+              <li class="p-concept__item">
+                <span class="p-concept__item-en">effulgent</span>
+                <span class="p-concept__item-dot"></span>
+                <span class="p-concept__item-ja">輝く存在へ</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- catch -->
+      <section class="p-catch">
+        <div class="p-catch__inner l-inner">
+          <h2 class="p-catch__title">
+            音楽業界初！<br />
+            収益化までサポートする<br class="u-mobile" />
+            ミュージックスクール
+          </h2>
+          <p class="p-catch__lead">
+            楽器や作詞作曲などの<br class="u-mobile" />
+            技術・知識はもちろんのこと<br />
+            自分で稼ぎつづけるための<br class="u-mobile" />
+            ビジネス面もサポートします！
+          </p>
+        </div>
+      </section>
+
+      <!-- reason -->
+      <section class="p-reason">
+        <div class="p-reason__inner l-inner">
+          <h2 class="p-reason__title">
+            きたむらミュージック<br class="u-mobile" />スクールが選ばれる理由
+          </h2>
+          <ul class="p-reason__list">
+            <li class="p-reason__item p-reason-item">
+              <div class="p-reason-item__img">
+                <picture>
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="./images/reason01.jpg"
+                  />
+                  <img
+                    src="./images/reason01_sp.jpg"
+                    alt="ピアノの前で犬を抱いて笑う講師の男性"
+                  />
+                </picture>
+              </div>
+              <div class="p-reason-item__content">
+                <h3 class="p-reason-item__title">
+                  技術面はプロによるマンツーマン授業！
+                </h3>
+                <p class="p-reason-item__text">
+                  第一線で活躍するプロによるマンツーマン授業で、きめ細かな技術指導が受けられます。
+                </p>
+              </div>
+            </li>
+            <li class="p-reason__item p-reason-item">
+              <div class="p-reason-item__img">
+                <picture>
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="./images/reason02.jpg"
+                  />
+                  <img
+                    src="./images/reason02_sp.jpg"
+                    alt="男性と女性が机で打ち合わせをしている様子"
+                  />
+                </picture>
+              </div>
+              <div class="p-reason-item__content">
+                <h3 class="p-reason-item__title">
+                  収益化するためのビジネスサポート！
+                </h3>
+                <p class="p-reason-item__text">
+                  コンセプト設計や集客方法、マーケティングリサーチなど、音楽で稼ぎつづけるための方法やマインドセットをサポートするクラスをご用意。
+                </p>
+              </div>
+            </li>
+            <li class="p-reason__item p-reason-item">
+              <div class="p-reason-item__img">
+                <picture>
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="./images/reason03.jpg"
+                  />
+                  <img
+                    src="./images/reason03_sp.jpg"
+                    alt="ギターを持って譜面に書き込む人の手元"
+                  />
+                </picture>
+              </div>
+              <div class="p-reason-item__content">
+                <h3 class="p-reason-item__title">
+                  24時間365日使える練習ROOMを完備！
+                </h3>
+                <p class="p-reason-item__text">
+                  一年中使える個室の練習ROOMを完備しているため、お仕事帰りや合間の時間も自由に練習が可能です。　（アプリで予約が必要です）
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- voice -->
+      <section class="p-voice">
+        <div class="p-voice__inner">
+          <h2 class="p-voice__title">生徒さんたちの声</h2>
+          <div class="p-voice__container">
+            <div class="p-voice__swiper swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide p-voice__slide">
+                  <article class="p-voice__item p-voice-item">
+                    <a href="./result-details.html" class="p-voice-item__link">
+                      <div class="p-voice-item__img">
+                        <img
+                          src="./images/result01.jpg"
+                          alt="マイクを持って笑顔で拳を上げる男性"
+                        />
+                      </div>
+                      <h3 class="p-voice-item__title">
+                        証券会社勤務　丸山さん
+                      </h3>
+                      <p class="p-voice-item__text">
+                        昔やっていた音楽活動で、副収入が得られるようになったので、毎日充実するようになりました。
+                      </p>
+                    </a>
+                  </article>
+                </div>
+
+                <div class="swiper-slide p-voice__slide">
+                  <article class="p-voice__item p-voice-item">
+                    <a href="./result-details.html" class="p-voice-item__link">
+                      <div class="p-voice-item__img">
+                        <img
+                          src="./images/result02.jpg"
+                          alt="ピアノの前で白い犬を抱く女性"
+                        />
+                      </div>
+                      <h3 class="p-voice-item__title">IT会社勤務　S.Eさん</h3>
+                      <p class="p-voice-item__text">
+                        プロの指導が受けられるので、技術が確実に上がるし、音楽への考え方とかも勉強できて最高です。
+                      </p>
+                    </a>
+                  </article>
+                </div>
+
+                <div class="swiper-slide p-voice__slide">
+                  <article class="p-voice__item p-voice-item">
+                    <a href="./result-details.html" class="p-voice-item__link">
+                      <div class="p-voice-item__img">
+                        <img
+                          src="./images/result03.jpg"
+                          alt="アコースティックギターを弾く男性"
+                        />
+                      </div>
+                      <h3 class="p-voice-item__title">都内大学生　田森さん</h3>
+                      <p class="p-voice-item__text">
+                        就職する前にビジネスの事が学べるし、好きな音楽で稼げるようになったので選択肢が増えました。
+                      </p>
+                    </a>
+                  </article>
+                </div>
+
+                <div class="swiper-slide p-voice__slide">
+                  <article class="p-voice__item p-voice-item">
+                    <a href="./result-details.html" class="p-voice-item__link">
+                      <div class="p-voice-item__img">
+                        <img
+                          src="./images/result04.jpg"
+                          alt="アコースティックギターを弾く女性"
+                        />
+                      </div>
+                      <h3 class="p-voice-item__title">
+                        医療機関勤務　木村さん
+                      </h3>
+                      <p class="p-voice-item__text">
+                        仕事の合間にレッスンを受けています。少しずつ弾ける曲が増えて、発表会に出られるようになりました。
+                      </p>
+                    </a>
+                  </article>
+                </div>
+
+                <div class="swiper-slide p-voice__slide">
+                  <article class="p-voice__item p-voice-item">
+                    <a href="./result-details.html" class="p-voice-item__link">
+                      <div class="p-voice-item__img">
+                        <img
+                          src="./images/result05.jpg"
+                          alt="マイクの前で歌う女性"
+                        />
+                      </div>
+                      <h3 class="p-voice-item__title">専業主婦　高橋さん</h3>
+                      <p class="p-voice-item__text">
+                        子育てで諦めていた歌を、もう一度始めました。先生の指導で、人前で歌える自信がつきました。
+                      </p>
+                    </a>
+                  </article>
+                </div>
+
+                <div class="swiper-slide p-voice__slide">
+                  <article class="p-voice__item p-voice-item">
+                    <a href="./result-details.html" class="p-voice-item__link">
+                      <div class="p-voice-item__img">
+                        <img
+                          src="./images/result06.jpg"
+                          alt="エレキギターを持つ女性"
+                        />
+                      </div>
+                      <h3 class="p-voice-item__title">
+                        デザイン会社勤務　K.Mさん
+                      </h3>
+                      <p class="p-voice-item__text">
+                        好きなアーティストの曲が弾けるようになり、演奏動画を投稿したら、たくさん反応をもらえました。
+                      </p>
+                    </a>
+                  </article>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-voice__prev swiper-button-prev">
+              <img src="./images/arrow_l.svg" alt="前へ" />
+            </div>
+            <div class="p-voice__next swiper-button-next">
+              <img src="./images/arrow_r.svg" alt="次へ" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- flow -->
+      <section class="p-flow">
+        <div class="p-flow__inner l-inner">
+          <h2 class="p-flow__title">ご利用の流れ</h2>
+          <ul class="p-flow__list">
+            <li class="p-flow__item p-flow-item">
+              <div class="p-flow-item__wrap">
+                <div class="p-flow-item__head">
+                  <span class="p-flow-item__dot"></span>
+                  <h3 class="p-flow-item__title">お問い合わせ</h3>
+                </div>
+                <p class="p-flow-item__text">
+                  まずはフォームまたはメールにてお問い合わせください。<br />
+                  ヒアリングの日程を調整します。
+                </p>
+              </div>
+            </li>
+            <li class="p-flow__item p-flow-item">
+              <div class="p-flow-item__wrap">
+                <div class="p-flow-item__head">
+                  <span class="p-flow-item__dot"></span>
+                  <h3 class="p-flow-item__title">ヒアリング</h3>
+                </div>
+                <p class="p-flow-item__text">
+                  現在の技術面や将来の目標などをお伺いします。<br />
+                  悩みや不安な事もお気軽にご相談ください。
+                </p>
+              </div>
+            </li>
+
+            <li class="p-flow__item p-flow-item">
+              <div class="p-flow-item__wrap">
+                <div class="p-flow-item__head">
+                  <span class="p-flow-item__dot"></span>
+                  <h3 class="p-flow-item__title">プランのご提案</h3>
+                </div>
+                <p class="p-flow-item__text">
+                  ライフスタイルや目標によって最適なプランをご提案します。<br />
+                  継続できるようサポートいたします。
+                </p>
+              </div>
+            </li>
+            <li class="p-flow__item p-flow-item">
+              <div class="p-flow-item__wrap">
+                <div class="p-flow-item__head">
+                  <span class="p-flow-item__dot"></span>
+                  <h3 class="p-flow-item__title">ご入学</h3>
+                </div>
+                <p class="p-flow-item__text">
+                  お申し込み完了後、レッスンがスタートします。<br />
+                  マンツーマン指導なので、いつからでもスタートが可能です。
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- faq -->
+      <section class="p-faq">
+        <div class="p-faq__inner l-inner">
+          <h2 class="p-faq__title">よくあるご質問</h2>
+          <div class="p-faq__list">
+            <dl class="p-faq__item p-faq-item js-faq-button">
+              <dt class="p-faq-item__head">
+                <button
+                  type="button"
+                  class="p-faq-item__button"
+                  aria-expanded="false"
+                  aria-controls="faq-answer-1"
+                >
+                  <span class="p-faq-item__q">Q</span>
+                  <span class="p-faq-item__question"
+                    >どのような生徒さんがどれぐらいの期間で稼いでいますか？</span
+                  >
+                  <span class="p-faq-item__icon" aria-hidden="true"></span>
+                </button>
+              </dt>
+              <dd class="p-faq-item__body" id="faq-answer-1">
+                <div class="p-faq-item__panel">
+                  <div class="p-faq-item__answer-wrap">
+                    <span class="p-faq-item__a">A</span>
+                    <p class="p-faq-item__answer">
+                      個人差はありますが、会社員や学生など、さまざまな生徒さんが、入学後数か月ほどで収益を得られるようになっています。
+                    </p>
+                  </div>
+                </div>
+              </dd>
+            </dl>
+            <dl class="p-faq__item p-faq-item js-faq-button">
+              <dt class="p-faq-item__head">
+                <button
+                  type="button"
+                  class="p-faq-item__button"
+                  aria-expanded="false"
+                  aria-controls="faq-answer-2"
+                >
+                  <span class="p-faq-item__q">Q</span>
+                  <span class="p-faq-item__question"
+                    >途中でプランを変更することは可能ですか？</span
+                  >
+                  <span class="p-faq-item__icon" aria-hidden="true"></span>
+                </button>
+              </dt>
+              <dd class="p-faq-item__body" id="faq-answer-2">
+                <div class="p-faq-item__panel">
+                  <div class="p-faq-item__answer-wrap">
+                    <span class="p-faq-item__a">A</span>
+                    <p class="p-faq-item__answer">
+                      途中でプラン変更も可能です。毎月15日までに申請すれば翌月からプランが変更となります。
+                    </p>
+                  </div>
+                </div>
+              </dd>
+            </dl>
+            <dl class="p-faq__item p-faq-item js-faq-button">
+              <dt class="p-faq-item__head">
+                <button
+                  type="button"
+                  class="p-faq-item__button"
+                  aria-expanded="false"
+                  aria-controls="faq-answer-3"
+                >
+                  <span class="p-faq-item__q">Q</span>
+                  <span class="p-faq-item__question"
+                    >入学金などの分割払いはできますか？</span
+                  >
+                  <span class="p-faq-item__icon" aria-hidden="true"></span>
+                </button>
+              </dt>
+              <dd class="p-faq-item__body" id="faq-answer-3">
+                <div class="p-faq-item__panel">
+                  <div class="p-faq-item__answer-wrap">
+                    <span class="p-faq-item__a">A</span>
+                    <p class="p-faq-item__answer">
+                      はい、可能です。ご希望の方は、お問い合わせの際にご相談ください。
+                    </p>
+                  </div>
+                </div>
+              </dd>
+            </dl>
+            <dl class="p-faq__item p-faq-item js-faq-button">
+              <dt class="p-faq-item__head">
+                <button
+                  type="button"
+                  class="p-faq-item__button"
+                  aria-expanded="false"
+                  aria-controls="faq-answer-4"
+                >
+                  <span class="p-faq-item__q">Q</span>
+                  <span class="p-faq-item__question"
+                    >休学することも可能ですか？</span
+                  >
+                  <span class="p-faq-item__icon" aria-hidden="true"></span>
+                </button>
+              </dt>
+              <dd class="p-faq-item__body" id="faq-answer-4">
+                <div class="p-faq-item__panel">
+                  <div class="p-faq-item__answer-wrap">
+                    <span class="p-faq-item__a">A</span>
+                    <p class="p-faq-item__answer">
+                      はい、可能です。お仕事やご家庭の事情などで通えなくなった場合は、事前にご連絡ください。
+                    </p>
+                  </div>
+                </div>
+              </dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- blog -->
+      <section class="p-blog">
+        <div class="p-blog__inner l-inner">
+          <h2 class="p-blog__title">ブログ</h2>
+          <ul class="p-blog__list">
+            <li class="p-blog__item p-blog-item">
+              <a href="./blog-details.html" class="p-blog-item__link">
+                <div class="p-blog-item__img-wrap c-card__img-wrap">
+                  <img
+                    src="./images/blog01_sp.jpg"
+                    alt="マイクを持って歌う女性"
+                  />
+                  <span class="c-card__category">SNS</span>
+                </div>
+                <h3 class="p-blog-item__title c-card__title">
+                  フォロワーではなくファンを増やせとは？
+                </h3>
+                <time datetime="0000-00-00" class="p-blog-item__date"
+                  >0000.00.00</time
+                >
+              </a>
+            </li>
+            <li class="p-blog__item p-blog-item">
+              <a href="./blog-details.html" class="p-blog-item__link">
+                <div class="p-blog-item__img-wrap c-card__img-wrap">
+                  <img
+                    src="./images/blog02_sp.jpg"
+                    alt="頭を抱えてソファに座る男性"
+                  />
+                  <span class="c-card__category">集客方法</span>
+                </div>
+                <h3 class="p-blog-item__title c-card__title">
+                  集客してる間は売れないという法則
+                </h3>
+                <time datetime="0000-00-00" class="p-blog-item__date"
+                  >0000.00.00</time
+                >
+              </a>
+            </li>
+            <li class="p-blog__item p-blog-item">
+              <a href="./blog-details.html" class="p-blog-item__link">
+                <div class="p-blog-item__img-wrap c-card__img-wrap">
+                  <img
+                    src="./images/blog03_sp.jpg"
+                    alt="アコースティックギターを弾く人"
+                  />
+                  <span class="c-card__category">ギター</span>
+                </div>
+                <h3 class="p-blog-item__title c-card__title">
+                  アルペジオが劇的に向上する3つの習慣
+                </h3>
+                <time datetime="0000-00-00" class="p-blog-item__date"
+                  >0000.00.00</time
+                >
+              </a>
+            </li>
+          </ul>
+          <div class="p-blog__more">
+            <a href="./blog-list.html" class="p-blog__more-link">ブログ一覧へ</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- btn -->
+      <div class="p-fixed-area">
+        <a href="./contact-form.html" class="c-btn--2 c-btn--fixed js-fixed-btn"
+          >お問い合わせ</a
+        >
+        <button
+          type="button"
+          class="c-pagetop js-pagetop js-fixed-btn"
+          aria-label="ページの先頭へ戻る"
+        >
+          <span class="c-pagetop__icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </main>
+
+    <!-- footer -->
+    <footer class="p-footer l-footer">
+      <div class="p-footer__inner l-inner">
+        <nav class="p-footer__nav p-footer-nav">
+          <ul class="p-footer-nav__items">
+            <li class="p-footer-nav__item">
+              <a href="./index.html" class="p-footer-nav__link">ホーム</a>
+            </li>
+            <li class="p-footer-nav__item">
+              <a href="./plan.html" class="p-footer-nav__link">料金</a>
+            </li>
+            <li class="p-footer-nav__item">
+              <a href="./blog-list.html" class="p-footer-nav__link">ブログ</a>
+            </li>
+            <li class="p-footer-nav__item">
+              <a href="./result-list.html" class="p-footer-nav__link">卒業実績</a>
+            </li>
+          </ul>
+        </nav>
+        <a href="./index.html" class="p-footer__logo">
+          <img
+            src="./images/logo-white.svg"
+            alt="きたむらミュージックスクール"
+          />
+        </a>
+        <p class="p-footer__copyright">
+          <small>Copyright © 0000 KITAMURA music school Inc. All Rights</small>
+        </p>
+        <ul class="p-footer__sns">
+          <li class="p-footer__sns-item">
+            <a
+              href="https://twitter.com/"
+              class="p-footer__sns-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="./images/icon-twitter.svg"
+                alt="Twitterへのリンク（別タブで開きます）"
+              />
+            </a>
+          </li>
+          <li class="p-footer__sns-item">
+            <a
+              href="https://www.facebook.com/"
+              class="p-footer__sns-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="./images/icon-facebook.svg"
+                alt="Facebookへのリンク（別タブで開きます）"
+              />
+            </a>
+          </li>
+          <li class="p-footer__sns-item">
+            <a
+              href="https://www.youtube.com/"
+              class="p-footer__sns-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="./images/icon-youtube.svg"
+                alt="YouTubeへのリンク（別タブで開きます）"
+              />
+            </a>
+          </li>
+          <li class="p-footer__sns-item">
+            <a
+              href="https://www.instagram.com/"
+              class="p-footer__sns-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="./images/icon-instagram.svg"
+                alt="Instagramへのリンク（別タブで開きます）"
+              />
+            </a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
 </html>

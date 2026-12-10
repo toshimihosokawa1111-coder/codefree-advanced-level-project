@@ -1,0 +1,85 @@
+@use "global" as *;
+
+.c-pagetop {
+  position: absolute;
+  right: myrem(20);
+  bottom: myrem(77);
+  width: myrem(68);
+  height: myrem(68);
+  background: rgba(0, 0, 0, 0.50);
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s, visibility 0.4s;
+
+  &.is-show {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  @include mq(md) {
+    right: myrem(116);
+    bottom: myrem(90);
+
+    &:hover {
+      opacity: 0;
+    }
+
+    &.is-show:hover {
+      opacity: 0.7;
+    }
+  }
+}
+
+.c-pagetop__icon {
+  display: block;
+  position: relative;
+  width: myrem(16);
+  height: myrem(16);
+
+  @include mq(md) {
+    width: myrem(22);
+    height: myrem(20);
+  }
+}
+
+.c-pagetop__icon::before,
+.c-pagetop__icon::after {
+  content: "";
+  position: absolute;
+  width: myrem(23);
+  height: myrem(4);
+  background: $white;
+  border-radius: myrem(2);
+  bottom: myrem(-2);
+
+  @include mq(md) {
+    width: myrem(23);
+    bottom: 0;
+  }
+}
+
+.c-pagetop__icon::before {
+  left: myrem(-2.5);
+  transform-origin: left bottom;
+  transform: rotate(-55deg);
+
+  @include mq(md) {
+    left: 0;
+  }
+}
+
+.c-pagetop__icon::after {
+  right: myrem(-2.5);
+  transform-origin: right bottom;
+  transform: rotate(55deg);
+
+  @include mq(md) {
+    right: 0;
+  }
+}

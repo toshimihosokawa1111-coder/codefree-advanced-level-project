@@ -1,0 +1,42 @@
+@use "global" as *;
+
+.p-blog-list {
+  padding-top: myrem(46);
+  padding-bottom: myrem(203);
+
+  @include mq(md) {
+    padding-top: myrem(67);
+    padding-bottom: myrem(210);
+  }
+}
+
+.p-blog-list__title {
+  font-size: myrem(25);
+  font-weight: bold;
+  line-height: calc(40 / 25);
+  text-align: center;
+}
+
+.p-blog-list__list {
+  margin-top: myrem(38);
+}
+
+.p-blog-list__item {
+  margin-top: myrem(39);
+
+  @include mq(md) {
+    margin-top: myrem(70);
+  }
+}
+
+.p-blog-list__item:first-child {
+  margin-top: 0;
+}
+
+.p-blog-list__pagination {
+  margin-top: myrem(59);
+
+  @include mq(md) {
+    margin-top: myrem(70);
+  }
+}

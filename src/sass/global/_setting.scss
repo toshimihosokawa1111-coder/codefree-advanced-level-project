@@ -1,18 +1,20 @@
 @use 'sass:math';
 
 // インナー幅
-$innerWidth: 1024px;
+$innerWidth: 1040px;
 
 // 余白
-$padding-pc: 25px;
+$padding-pc: 30px;
 $padding-sp: 20px;
 
 // フォント
-$font-main: "";
-
+$font-main: "Yu Gothic", "Yu Gothic Medium", "游ゴシック体", YuGothic, "Noto Sans JP", sans-serif;
 // 色指定
-$black: #333;
+$black: #000;
 $white: #fff;
+$red: #CB0000;
+$bg-light-gray: #E8E8E8;
+$gray: rgba(#00000080, 0.502%);
 
 // ブレイクポイント
 $breakpoints: (

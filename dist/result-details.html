@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>卒業実績詳細 | きたむらミュージックスクール</title>
+    <meta
+      name="description"
+      content="きたむらミュージックスクールの卒業実績の詳細ページです。卒業生の声と活躍をご紹介します。"
+    />
+    <meta
+      property="og:title"
+      content="卒業実績詳細 | きたむらミュージックスクール"
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://example.com/result-details.html" />
+    <meta property="og:image" content="https://example.com/images/ogp.jpg" />
+    <meta property="og:site_name" content="きたむらミュージックスクール" />
+    <meta
+      property="og:description"
+      content="きたむらミュージックスクールの卒業実績の詳細ページです。卒業生の声と活躍をご紹介します。"
+    />
+    <!-- favicon -->
+    <link rel="icon" href="./images/logo.svg" />
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <!-- css -->
+    <link rel="stylesheet" href="./css/styles.css" />
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <!-- jQuery -->
+    <script
+      defer
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <!-- JavaScript -->
+    <script defer src="./js/script.js"></script>
+  </head>
+  <body>
+    <!-- header -->
+    <header class="p-header l-header">
+      <div class="p-header__inner l-inner">
+        <div class="p-header__logo">
+          <a href="./index.html">
+            <span class="p-header__image">
+              <img src="./images/logo.svg" alt="きたむらミュージックスクール" />
+            </span>
+            <span class="p-header__title"
+              >きたむら<span>ミュージックスクール</span>
+            </span>
+          </a>
+        </div>
+
+        <!-- hamburger -->
+        <button
+          type="button"
+          class="p-header__hamburger js-hamburger"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+          aria-controls="drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="p-header__nav">
+          <nav class="p-header-nav">
+            <ul class="p-header-nav__items">
+              <li class="p-header-nav__item">
+                <a href="./plan.html" class="p-header-nav__link">料金</a>
+              </li>
+              <li class="p-header-nav__item">
+                <a href="./blog-list.html" class="p-header-nav__link">ブログ</a>
+              </li>
+              <li class="p-header-nav__item">
+                <a href="./result-list.html" class="p-header-nav__link"
+                  >卒業実績</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <div class="p-header-nav__btn">
+            <a href="./contact-form.html" class="c-btn">お問い合わせ</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- drawer -->
+      <div class="c-drawer js-drawer" id="drawer" aria-hidden="true">
+        <nav class="c-drawer__nav" aria-label="メインメニュー">
+          <ul class="c-drawer__items">
+            <li class="c-drawer__item">
+              <a href="./plan.html" class="c-drawer__link js-drawer-link"
+                >料金</a
+              >
+            </li>
+            <li class="c-drawer__item">
+              <a href="./blog-list.html" class="c-drawer__link js-drawer-link"
+                >ブログ</a
+              >
+            </li>
+            <li class="c-drawer__item">
+              <a href="./result-list.html" class="c-drawer__link js-drawer-link"
+                >卒業実績</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="l-main">
+      <!-- breadcrumb -->
+      <nav class="c-breadcrumb" aria-label="パンくずリスト">
+        <div class="c-breadcrumb__inner l-inner">
+          <div class="c-breadcrumb__list">
+            <span class="c-breadcrumb__item">
+              <a href="./index.html" class="c-breadcrumb__link">ホーム</a>
+            </span>
+            <span class="c-breadcrumb__item">
+              <a href="./result-list.html" class="c-breadcrumb__link"
+                >卒業実績</a
+              >
+            </span>
+            <span class="c-breadcrumb__item">
+              <a href="./result-list.html" class="c-breadcrumb__link"
+                >ポップス</a
+              >
+            </span>
+            <span class="c-breadcrumb__item" aria-current="page">
+              <a href="#" class="c-breadcrumb__link"
+                >タイトルが入ります。タイトルが入ります。タイトルが入ります。</a
+              >
+            </span>
+          </div>
+        </div>
+      </nav>
+
+      <!-- result-single -->
+      <div class="p-result-single">
+        <div class="p-result-single__inner l-inner">
+          <!-- article -->
+          <article class="p-result-single__article c-card">
+            <div class="p-result-single__article-img c-card__img-wrap">
+              <img
+                src="./images/result01.jpg"
+                alt="マイクを持って笑顔で拳を上げる男性"
+              />
+              <span class="p-result-single__article-category c-card__category"
+                >ポップス</span
+              >
+            </div>
+            <h1 class="p-result-single__article-title c-card__title">
+              タイトルが入ります。タイトルが入ります。タイトルが入ります。
+            </h1>
+            <time
+              datetime="0000-00-00"
+              class="p-result-single__article-date c-card__date"
+              >0000.00.00</time
+            >
+
+            <!-- profile -->
+            <div class="p-result-single__profile">
+              <table class="p-result-single__table">
+                <tbody>
+                  <tr>
+                    <th scope="row" class="p-result-single__th">名前</th>
+                    <td class="p-result-single__td">丸山</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="p-result-single__th">職業</th>
+                    <td class="p-result-single__td">証券会社勤務</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="p-result-single__th">ジャンル</th>
+                    <td class="p-result-single__td">入力欄</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="p-result-single__th">実績</th>
+                    <td class="p-result-single__td">入力欄</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="p-result-single__th">SNS</th>
+                    <td class="p-result-single__td">入力欄</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p class="p-result-single__text">
+                昔やっていた音楽活動で、副収入が得られるようになったので、毎日充実するようになりました。
+              </p>
+            </div>
+          </article>
+
+          <!-- pager -->
+          <nav class="p-result-single__pager c-pager" aria-label="前後の記事">
+            <ul class="p-result-single__pager-list c-pager__list">
+              <li class="c-pager__item">
+                <a href="./result-details.html" class="c-pager__link">
+                  <span class="c-pager__label c-pager__label--prev"
+                    >◀︎ 前の記事</span
+                  >
+                  <div class="c-pager__post">
+                    <div class="c-pager__img">
+                      <img
+                        src="./images/blog01.jpg"
+                        alt="マイクを持って歌う女性"
+                      />
+                    </div>
+                    <p class="c-pager__text">
+                      タイトルが入ります。タイトルが入ります。タイトルが入ります。
+                    </p>
+                  </div>
+                </a>
+              </li>
+              <li class="c-pager__item">
+                <a href="./result-details.html" class="c-pager__link">
+                  <span class="c-pager__label c-pager__label--next"
+                    >次の記事 ▶︎</span
+                  >
+                  <div class="c-pager__post">
+                    <div class="c-pager__img">
+                      <img
+                        src="./images/blog01.jpg"
+                        alt="マイクを持って歌う女性"
+                      />
+                    </div>
+                    <p class="c-pager__text">
+                      タイトルが入ります。タイトルが入ります。タイトルが入ります。
+                    </p>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- related -->
+          <section class="p-result-single__related">
+            <h2 class="p-result-single__related-title c-bar-title">関連記事</h2>
+            <ul class="p-result-single__related-list">
+              <li class="p-result-single__related-item c-card-side">
+                <a
+                  href="./result-details.html"
+                  class="p-result-single__related-link c-card-side__link"
+                >
+                  <div class="p-result-single__related-img c-card-side__img">
+                    <img
+                      src="./images/result02.jpg"
+                      alt="ピアノの前で白い犬を抱く女性"
+                    />
+                    <span
+                      class="p-result-single__related-category c-card-side__category"
+                      >ロック</span
+                    >
+                  </div>
+                  <div class="c-card-side__body">
+                    <h3
+                      class="p-result-single__related-heading c-card-side__title"
+                    >
+                      タイトルが入ります。タイトルが入ります。タイトルが入ります。
+                    </h3>
+                    <time datetime="0000-00-00" class="c-card-side__date"
+                      >0000.00.00</time
+                    >
+                  </div>
+                </a>
+              </li>
+              <li class="p-result-single__related-item c-card-side">
+                <a
+                  href="./result-details.html"
+                  class="p-result-single__related-link c-card-side__link"
+                >
+                  <div class="p-result-single__related-img c-card-side__img">
+                    <img
+                      src="./images/result03.jpg"
+                      alt="アコースティックギターを弾く男性"
+                    />
+                    <span
+                      class="p-result-single__related-category c-card-side__category"
+                      >ジャズ</span
+                    >
+                  </div>
+                  <div class="c-card-side__body">
+                    <h3
+                      class="p-result-single__related-heading c-card-side__title"
+                    >
+                      タイトルが入ります。タイトルが入ります。タイトルが入ります。
+                    </h3>
+                    <time datetime="0000-00-00" class="c-card-side__date"
+                      >0000.00.00</time
+                    >
+                  </div>
+                </a>
+              </li>
+              <li class="p-result-single__related-item c-card-side">
+                <a
+                  href="./result-details.html"
+                  class="p-result-single__related-link c-card-side__link"
+                >
+                  <div class="p-result-single__related-img c-card-side__img">
+                    <img
+                      src="./images/result04.jpg"
+                      alt="アコースティックギターを弾く女性"
+                    />
+                    <span
+                      class="p-result-single__related-category c-card-side__category"
+                      >ラテン</span
+                    >
+                  </div>
+                  <div class="c-card-side__body">
+                    <h3
+                      class="p-result-single__related-heading c-card-side__title"
+                    >
+                      タイトルが入ります。タイトルが入ります。タイトルが入ります。
+                    </h3>
+                    <time datetime="0000-00-00" class="c-card-side__date"
+                      >0000.00.00</time
+                    >
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+
+      <!-- btn -->
+      <div class="p-fixed-area">
+        <a href="./contact-form.html" class="c-btn--2 c-btn--fixed js-fixed-btn"
+          >お問い合わせ</a
+        >
+        <button
+          type="button"
+          class="c-pagetop js-pagetop js-fixed-btn"
+          aria-label="ページの先頭へ戻る"
+        >
+          <span class="c-pagetop__icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </main>
+
+    <!-- footer -->
+    <footer class="p-footer l-footer">
+      <div class="p-footer__inner l-inner">
+        <nav class="p-footer__nav p-footer-nav">
+          <ul class="p-footer-nav__items">
+            <li class="p-footer-nav__item">
+              <a href="./index.html" class="p-footer-nav__link">ホーム</a>
+            </li>
+            <li class="p-footer-nav__item">
+              <a href="./plan.html" class="p-footer-nav__link">料金</a>
+            </li>
+            <li class="p-footer-nav__item">
+              <a href="./blog-list.html" class="p-footer-nav__link">ブログ</a>
+            </li>
+            <li class="p-footer-nav__item">
+              <a href="./result-list.html" class="p-footer-nav__link"
+                >卒業実績</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <a href="./index.html" class="p-footer__logo">
+          <img
+            src="./images/logo-white.svg"
+            alt="きたむらミュージックスクール"
+          />
+        </a>
+        <p class="p-footer__copyright">
+          <small>Copyright © 0000 KITAMURA music school Inc. All Rights</small>
+        </p>
+        <ul class="p-footer__sns">
+          <li class="p-footer__sns-item">
+            <a
+              href="https://twitter.com/"
+              class="p-footer__sns-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="./images/icon-twitter.svg"
+                alt="Twitterへのリンク（別タブで開きます）"
+              />
+            </a>
+          </li>
+          <li class="p-footer__sns-item">
+            <a
+              href="https://www.facebook.com/"
+              class="p-footer__sns-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="./images/icon-facebook.svg"
+                alt="Facebookへのリンク（別タブで開きます）"
+              />
+            </a>
+          </li>
+          <li class="p-footer__sns-item">
+            <a
+              href="https://www.youtube.com/"
+              class="p-footer__sns-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="./images/icon-youtube.svg"
+                alt="YouTubeへのリンク（別タブで開きます）"
+              />
+            </a>
+          </li>
+          <li class="p-footer__sns-item">
+            <a
+              href="https://www.instagram.com/"
+              class="p-footer__sns-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="./images/icon-instagram.svg"
+                alt="Instagramへのリンク（別タブで開きます）"
+              />
+            </a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
