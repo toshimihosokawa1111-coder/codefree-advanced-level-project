@@ -41,3 +41,10 @@
     margin-top: myrem(10);
   }
 }
+
+.p-result-list__pagination {
+  margin-top: myrem(59);
+  @include mq(md) {
+    margin-top: myrem(71);
+  }
+}

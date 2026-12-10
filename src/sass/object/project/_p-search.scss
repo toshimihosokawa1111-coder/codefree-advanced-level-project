@@ -38,3 +38,11 @@
     row-gap: myrem(70);
   }
 }
+
+.p-search__pagination {
+  margin-top: myrem(59);
+
+  @include mq(md) {
+    margin-top: myrem(70);
+  }
+}

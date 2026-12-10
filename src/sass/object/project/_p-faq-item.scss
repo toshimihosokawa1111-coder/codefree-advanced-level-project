@@ -73,7 +73,7 @@
     position: absolute;
     top: calc(50% + #{myrem(5)});
     width: myrem(13);
-    height: myrem(1);
+    height: 1px;
     background: $black;
 
     @include mq(md) {

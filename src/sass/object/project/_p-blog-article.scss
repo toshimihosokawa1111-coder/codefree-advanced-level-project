@@ -1,10 +1,6 @@
 @use "global" as *;
 
-.p-blog-article__body {
-
-}
-
-.p-blog-article__body h2 {
+.p-blog-single__article-body h2 {
   margin-top: myrem(39);
   font-size: myrem(20);
   font-weight: bold;
@@ -16,7 +12,7 @@
   }
 }
 
-.p-blog-article__body p {
+.p-blog-single__article-body p {
   margin-top: myrem(27);
   font-size: myrem(16);
   line-height: calc(30 / 16);
@@ -28,7 +24,7 @@
   }
 }
 
-.p-blog-article__body h2 + p {
+.p-blog-single__article-body h2 + p {
   margin-top: myrem(17);
 
   @include mq(md) {
@@ -36,7 +32,7 @@
   }
 }
 
-.p-blog-article__body figure {
+.p-blog-single__article-body figure {
   margin-top: myrem(39);
 
   @include mq(md) {
@@ -44,16 +40,17 @@
   }
 }
 
-.p-blog-article__body img {
+.p-blog-single__article-body img {
   aspect-ratio: 335 / 200;
   object-fit: cover;
   vertical-align: bottom;
+
   @include mq(md) {
     width: myrem(335);
   }
 }
 
-.p-blog-article__body ul  {
+.p-blog-single__article-body ul {
   margin-top: myrem(27);
   margin-bottom: myrem(38);
 
@@ -63,7 +60,7 @@
   }
 }
 
-.p-blog-article__body li  {
+.p-blog-single__article-body li {
   position: relative;
   font-size: myrem(16);
   line-height: calc(30 / 16);
@@ -82,7 +79,7 @@
   }
 }
 
-.p-blog-article__body h3 {
+.p-blog-single__article-body h3 {
   position: relative;
   margin-top: myrem(48);
   font-size: myrem(20);
@@ -101,7 +98,6 @@
   }
 
   @include mq(md) {
-
     &::after {
       height: myrem(20);
       top: myrem(3);
@@ -109,7 +105,7 @@
   }
 }
 
-.p-blog-article__body blockquote  {
+.p-blog-single__article-body blockquote {
   position: relative;
   padding: myrem(17) myrem(20) myrem(11) myrem(70);
   margin-top: myrem(20);
@@ -135,15 +131,15 @@
   }
 }
 
-.p-blog-article__body blockquote p {
+.p-blog-single__article-body blockquote p {
   margin-top: 0;
 }
 
-.p-blog-article__body blockquote + p {
+.p-blog-single__article-body blockquote + p {
   margin-top: myrem(27);
 }
 
-.p-blog-article__body a {
+.p-blog-single__article-body a {
   position: relative;
   display: inline;
   font-size: myrem(20);
@@ -161,8 +157,6 @@
     height: 1px;
     background: $red;
     z-index: 1;
- }
+  }
 }
-
-
 
